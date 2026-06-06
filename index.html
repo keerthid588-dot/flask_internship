@@ -141,8 +141,68 @@
             <h1>Responsive Website</h1>
             <p>Loren ipsum, dolor sit amet consectetur adipiscing eli</p>
         </div>
-    </body>
-    </html>
+        <br><br><br><br><br><br><br>
+        <h1 id="title">hello</h1>
+        <script>
+            let heading = document.getElementById("title").innerHTML = "Welcome"
+            document.getElementById("title").style.color = "red";
+            document.getElementById("title").style.backgroundColor = "  blue";
+        </script>
+        <br><br><br><br><br><br><br>
+        <h2 id ="title1">Keerthi</h2>
+        <button onclick="changecolor()">applycolor</button>
+        <script>
+            function changecolor(){
+                document.getElementById("title1").style.color = "red";
+                document.getElementById("title1").innerHTML = "keerthi doddipatla";
+            }
+                
+        </script>
+        <br><br><br><br><br><br><br>
+        
+        <h3 id="title">hello</h3> 
+        <button onclick="showMessage()">submit</button>
+        <script>
+            alert("welcome to my Website");
+            function showMessage(){
+                alert("welcome to my Website");
+            }
+        </script>
+
+        <br><br><br><br><br><br><br>
+        <input type ="text" id="name"placeholder="Enter your name">
+        <input type ="email" id="email" placeholder="Enter your email">
+        <input type ="password" id="password" placeholder="Enter your password">
+        <input type ="number" id="number" placeholder="Enter your number">
+        <button onclick="ShowName()">submit</button>
+        <script>
+            function ShowName(){
+                let name = document.getElementById("name").value;
+                let email = document.getElementById("email").value;
+                let password = document.getElementById("password").value;
+                let number = document.getElementById("number").value;
+                alert("welcome " + name + "\nEmail: " + email + "\nPassword: " + password + "\nNumber: " + number);
+            }
+        </script>
+            <br><br><br><br><br><br><br>
+            <input type ="text" id="names"placeholder="Enter your name">
+        <input type ="email" id="emails" placeholder="Enter your email">
+        <input type ="password" id="passwords" placeholder="Enter your password">
+        <input type ="number" id="numbers" placeholder="Enter your number">
+        <button onclick="ShowName()">submit</button>
+        <p id ="output"></p>
+         <script>
+            function ShowName(){
+                let name = document.getElementById("names").value;
+                let email = document.getElementById("emails").value;
+                let password = document.getElementById("passwords").value;
+                let number = document.getElementById("numbers").value;
+                document.getElementById("output").innerHTML = "welcome " + name + "<br>Email: " + email + "<br>Password: " + password + "<br>Number: " + number;
+            }
+        </script>
+            <br><br><br><br><br><br><br>
+            
+         </body>
+        </html>
+
   
-</body>
-</html>
